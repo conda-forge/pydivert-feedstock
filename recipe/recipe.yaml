@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pydivert
-  version: "3.1.3"
+  version: "4.0.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/pydivert-${{ version }}.tar.gz
-  sha256: e5cba087f3f17eb66cf50965cf9670c55691c580f81dcad20549a0ef49af8e06
+  sha256: fdbd54abdf8f1ec4c4d8dcd9be1f52d50cd33228c6129683ed730ed1cbfb32ca
 
 build:
-  number: 2
+  number: 0
   skip: not win
   script: ${{ PYTHON }} -m pip install . -vv
 
